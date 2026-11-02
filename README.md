@@ -4,7 +4,7 @@
 
 Continuation Intelligence brings CI Kernel continuity instructions and Boardroom decision-support instructions together in one package. Start directly. You do not need a separate Kernel installation or a sequence of book chapters.
 
-**Continuity & Recovery candidate: 1.3.0-rc.2.** This branch prepares checkpoint/recovery guides and clarifies how to distinguish uncertain interacting factors from verified hard constraints. It is not a published release. The stable `main` package remains 1.2.0 until review and approval.
+**Continuity & Recovery public prerelease: [1.3.0-rc.2](https://github.com/andrewtanci/ci-boardroom/releases/tag/1.3.0-rc.2), published 30 October 2026.** This release candidate includes checkpoint/recovery guides and clarifies how to distinguish uncertain interacting factors from verified hard constraints. It is not stable 1.3.0; review and approval for stable promotion remain outstanding.
 
 ## Try CI
 
